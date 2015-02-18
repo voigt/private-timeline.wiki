@@ -1,4 +1,4 @@
-Accessing the dayone journal can be done by using the 'dayone' node module. 
+Accessing the dayone journal can be done by using the ['dayone'](https://github.com/pwaldhauer/dayone) [node module](https://www.npmjs.com/package/dayone). 
 
 ``` JavaScript
 var DayOne = require('dayone').DayOne;
